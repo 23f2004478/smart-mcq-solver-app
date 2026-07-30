@@ -4,3 +4,5 @@ transformers==5.12.1
 peft==0.19.1
 numpy==2.5.0
 pandas==3.0.3
+sentencepiece==0.2.2
+tiktoken==0.13.0
